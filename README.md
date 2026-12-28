@@ -1,8 +1,8 @@
 # API de usuarios con autenticación JWT
 
-## Cómo correrlo
+## Como correrlo
 1. `npm install`
-2. Copia `.env.example` como `.env` y pon tus datos.
+2. En `.env` pon tus datos.
 3. Crea la tabla con `schema.sql`. Si ya tienes una tabla `usuarios`, usa una base de datos nueva.
 4. `npm run dev`
 
